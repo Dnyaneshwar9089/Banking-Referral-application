@@ -96,9 +96,9 @@ public class AuthController {
         );
 
         emailService.sendSimpleEMail(
-              "rasal9089@gmail.com",
+              userDetails.getEmail(),
                 "Welcome To Desi Bank !!!",
-                "Thank you for signing up. Your referral code is:" + "c7e4242f"
+                "Thank you for signing up. Your referral code is:"
         );
         log.info("mail send ");
 

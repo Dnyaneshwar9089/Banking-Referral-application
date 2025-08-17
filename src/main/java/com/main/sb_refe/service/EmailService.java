@@ -15,8 +15,8 @@ public class EmailService {
 
     public void sendSimpleEMail(String toEmail,String subject,String body){
         SimpleMailMessage simpleMailMessage=new SimpleMailMessage();
-        simpleMailMessage.setFrom("rasaldnyaneshwar2020@gmail.com");
-        simpleMailMessage.setTo("rasal9089@gmail.com");
+        simpleMailMessage.setFrom("desibank@gmail.com");
+        simpleMailMessage.setTo(toEmail);
         simpleMailMessage.setSubject(subject);
         simpleMailMessage.setText(body);
         log.info("email object {} :",simpleMailMessage);
